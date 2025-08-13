@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panel de Estructura - CX</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f5f7fa;
+        margin: 0;
+        padding: 0;
+        color: #333;
+      }
+      header {
+        background: #2c3e50;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      main {
+        padding: 20px;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+      }
+      section {
+        background: white;
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      h2 {
+        margin-top: 0;
+        font-size: 18px;
+        color: #2c3e50;
+      }
+      /* Notificaciones */
+      .notificacion {
+        background: #fff4e8;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+      /* Lista de tareas */
+      .tarea {
+        background: #f0f4ff;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+      .tarea .estado {
+        font-size: 12px;
+        color: #777;
+      }
+      /* Formularios pequeños */
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      input,
+      textarea,
+      select {
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 14px;
+      }
+      button {
+        background: #2c3e50;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #1a242f;
+      }
+      /* Métricas */
+      .metricas {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        text-align: center;
+      }
+      .metricas div {
+        background: #eaf4ff;
+        padding: 10px;
+        border-radius: 8px;
+        font-weight: bold;
+      }
+      /* Responsive */
+      @media (max-width: 768px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>📋 Panel de Estructura - CX</header>
+
+    <main>
+      <!-- Tareas del equipo -->
+      <section>
+        <h2>Tareas de Mi Equipo</h2>
+        <div class="tarea">
+          <strong>Revisión de Scripts</strong><br />
+          Link reunión: <a href="#">https://meet.google.com/abc-123</a><br />
+          <span class="estado">Estado: En progreso</span><br />
+          <form>
+            <select>
+              <option value="">Actualizar estado...</option>
+              <option>Pendiente</option>
+              <option>En progreso</option>
+              <option>Completada</option>
+            </select>
+            <input type="file" />
+            <button>📤 Subir evidencia</button>
+          </form>
+        </div>
+        <div class="tarea">
+          <strong>Capacitación de Nuevos Ingresos</strong><br />
+          Link reunión: <a href="#">https://zoom.us/j/987654321</a><br />
+          <span class="estado">Estado: Pendiente</span><br />
+          <form>
+            <select>
+              <option value="">Actualizar estado...</option>
+              <option>Pendiente</option>
+              <option>En progreso</option>
+              <option>Completada</option>
+            </select>
+            <input type="file" />
+            <button>📤 Subir evidencia</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Notificaciones -->
+      <section>
+        <h2>Notificaciones</h2>
+        <div class="notificacion">
+          🔔 Nueva tarea asignada: "Capacitación de Nuevos Ingresos".
+        </div>
+        <div class="notificacion">
+          🔔 Link de reunión actualizado para "Revisión de Scripts".
+        </div>
+        <div class="notificacion">
+          🔔 Evidencia de tarea revisada por Manuela.
+        </div>
+      </section>
+
+      <!-- Métricas rápidas -->
+      <section>
+        <h2>Métricas de tareas</h2>
+        <div class="metricas">
+          <div>📌 5 Tareas Pendientes</div>
+          <div>✅ 8 Completadas</div>
+          <div>📅 2 Reuniones Hoy</div>
+        </div>
+      </section>
+
+      <!-- Confirmar asistencia -->
+      <section>
+        <h2>Confirmar Asistencia a Reunión</h2>
+        <form>
+          <select required>
+            <option value="">Seleccionar reunión...</option>
+            <option>Revisión semanal</option>
+            <option>Capacitación Adeslas</option>
+            <option>Retroalimentación general</option>
+          </select>
+          <button>✔ Confirmar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

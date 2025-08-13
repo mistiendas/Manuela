@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App CX - Manuela</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f7f8fa;
+        margin: 0;
+        padding: 0;
+        color: #333;
+      }
+      header {
+        background: #4a90e2;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+      }
+      main {
+        padding: 20px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      section {
+        background: white;
+        border-radius: 10px;
+        padding: 15px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      h2 {
+        margin-top: 0;
+        font-size: 18px;
+        color: #4a90e2;
+      }
+      .tarea {
+        background: #f0f4ff;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+      }
+      .tarea strong {
+        color: #333;
+      }
+      .campaña {
+        background: #e8fff0;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+      }
+      .notificacion {
+        background: #fff4e8;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+      }
+      .reporte {
+        background: #f0f0f0;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>📋 Panel de Coordinación CX - Manuela</header>
+
+    <main>
+      <!-- Asignación de Tareas -->
+      <section>
+        <h2>Asignación de Tareas</h2>
+        <div class="tarea">
+          <strong>Tarea:</strong> Llamar a Cribas <br />
+          <strong>Asignado a:</strong> Javier Castano <br />
+          <strong>Fecha límite:</strong> 14/08/2025 <br />
+          <strong>Prioridad:</strong> Alta
+        </div>
+        <div class="tarea">
+          <strong>Tarea:</strong> Actualizar base de datos <br />
+          <strong>Asignado a:</strong> CX Valentina <br />
+          <strong>Fecha límite:</strong> 15/08/2025 <br />
+          <strong>Prioridad:</strong> Media
+        </div>
+        <div class="tarea">
+          <strong>Tarea:</strong> Barrido Satis <br />
+          <strong>Asignado a:</strong> Rosa <br />
+          <strong>Fecha límite:</strong> 30/08/2025 <br />
+          <strong>Prioridad:</strong> Alta
+        </div>
+      </section>
+
+      <!-- Información de campañas -->
+      <section>
+        <h2>Información de Campañas</h2>
+        <div class="campaña">
+          <strong>Campaña:</strong> RETENCION <br />
+          <strong>Descripción:</strong> (Alerta TMO muy bajo) Escuchar
+          propuestas TLs para subir TMO asesores Bottom
+        </div>
+        <div class="campaña">
+          <strong>Campaña:</strong> CITAS <br />
+          <strong>Descripción:</strong> Nuevo centro medico en Madrid, se
+          requiere formacion en dos semanas 28 agentes
+        </div>
+        <div class="campaña">
+          <strong>Campaña:</strong> CUADRO <br />
+          <strong>Descripción:</strong> Acciones referentes a barrido llamadas
+          cortadas, reunion programada 15/08/2025
+        </div>
+        <div class="campaña">
+          <strong>Campaña:</strong> CITAS <br />
+          <strong>Descripción:</strong> Aumento de Cribas de dos meses (REUNION
+          CON GRUPO AFECTADO)
+        </div>
+      </section>
+
+      <!-- Notificaciones -->
+      <section>
+        <h2>Notificaciones</h2>
+        <div class="notificacion">
+          🔔 Nueva tarea asignada a Laura: "Revisión de reportes de calidad".
+        </div>
+        <div class="notificacion">
+          🔔 Cambio en la campaña "CLICK TO CALL": aplica a polizas ISFAS y
+          MUGEJU.
+        </div>
+      </section>
+
+      <!-- Historial y Reportes -->
+      <section>
+        <h2>Historial y Reportes</h2>
+        <div class="reporte">
+          ✅ 12/08/2025 - Juan completó "Llamar a clientes pendientes".
+        </div>
+        <div class="reporte">
+          ✅ 11/08/2025 - Equipo CX completó "Revisión de protocolos".
+        </div>
+        <div class="reporte">📊 Tareas completadas esta semana: 8 / 10</div>
+      </section>
+    </main>
+  </body>
+</html>
